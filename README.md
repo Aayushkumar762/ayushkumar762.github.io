@@ -1,9 +1,9 @@
 # 💫 Hi 👋, I'm Aayush kumar
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+  💻 Frontend Developer
+📍 Muzaffarnagar, Uttar Pradesh, India 🇮🇳
 
 Email Me 👉 ✉️ **ayushkulhadiyakheditagan@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 
 - 🌱 **I’m currently learning:** javascript anc react.
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** ayushkulhadiyakheditagan@gmail..com
@@ -55,16 +55,16 @@ Email Me 👉 ✉️ **ayushkulhadiyakheditagan@gmail.com** For Collaboration/Pr
 ---
 
 # 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Aayushkumar762&show_icons=true&theme=tokyonight" />
+</p>
 
 <p align="center">
-  
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Aayushkumar762&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aayushkumar762&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aayushkuar762&theme=tokyonight" />
 </p>
 
 ---
+
 
 # 🔥 GitHub Streak
 
