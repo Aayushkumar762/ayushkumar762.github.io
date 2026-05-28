@@ -1,24 +1,25 @@
-```markdown
-# 👋 Hi, I'm Aayush Kumar
+# 💫 Hi 👋, I'm Aayush kumar
+**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
 
-<h3 align="center">🚀 Full Stack Developer | React.js Enthusiast | Future Software Engineer</h3>
+Email Me 👉 ✉️ **ayushkulhadiyakheditagan@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Frontend+Developer;React.js+Developer;Spring+Boot+Learner;Open+Source+Enthusiast;Future+Software+Engineer" />
-</p>
+- 🔭 
+- 🌱 **I’m currently learning:** javascript anc react.
+- 💬 **Ask me about:** Collaboration, Tech Support
+- 📫 **How to reach me:** ayushkulhadiyakheditagan@gmail..com
+- 😄 **Pronouns:** Aayush sir 
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
----
-
-<img align="right" alt="coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 ## 💫 About Me
 
 - 🎓 B.Tech CSE Student (Graduating in 2026)
 - 💻 Passionate about Web Development & Software Engineering
-- 🌱 Currently learning **React.js, Spring Boot & Backend Development**
 - 🚀 Building responsive and scalable web applications
 - 📊 Interested in AI, Data Analytics & Problem Solving
 - ⚡ Goal: Become a Top Software Engineer
+- 🎯 Focused on building responsive and user-friendly web applications
+- 🌱 Currently improving my React and JavaScript skills
 
 <br><br>
 
